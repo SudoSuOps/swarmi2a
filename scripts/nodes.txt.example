@@ -1,0 +1,46 @@
+# SwarmOrb Node List
+# Format: <node-id> <tailscale-ip>
+#
+# ZimaBoard Bees (20 nodes)
+bee-01 100.118.154.6
+bee-02 100.x.x.x
+bee-03 100.x.x.x
+bee-04 100.x.x.x
+bee-05 100.x.x.x
+bee-06 100.x.x.x
+bee-07 100.x.x.x
+bee-08 100.x.x.x
+bee-09 100.x.x.x
+bee-10 100.x.x.x
+bee-11 100.x.x.x
+bee-12 100.x.x.x
+bee-13 100.x.x.x
+bee-14 100.x.x.x
+bee-15 100.x.x.x
+bee-16 100.x.x.x
+bee-17 100.x.x.x
+bee-18 100.x.x.x
+bee-19 100.x.x.x
+bee-20 100.x.x.x
+
+# Jetson Orin Nano (20 nodes)
+orin-01 100.x.x.x
+orin-02 100.x.x.x
+orin-03 100.x.x.x
+orin-04 100.x.x.x
+orin-05 100.x.x.x
+orin-06 100.x.x.x
+orin-07 100.x.x.x
+orin-08 100.x.x.x
+orin-09 100.x.x.x
+orin-10 100.x.x.x
+orin-11 100.x.x.x
+orin-12 100.x.x.x
+orin-13 100.x.x.x
+orin-14 100.x.x.x
+orin-15 100.x.x.x
+orin-16 100.x.x.x
+orin-17 100.x.x.x
+orin-18 100.x.x.x
+orin-19 100.x.x.x
+orin-20 100.x.x.x
