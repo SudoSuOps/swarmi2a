@@ -11,7 +11,7 @@ from fastapi.responses import JSONResponse
 from .config import get_settings
 from .middleware.x402 import X402PaymentMiddleware
 from .middleware.rate_limit import RateLimitMiddleware
-from .routes import v1, discovery
+from .routes import v1, discovery, intake
 from .utils.lineage import get_request_logger
 
 # Configure logging
@@ -94,6 +94,7 @@ else:
 # Include routers
 app.include_router(discovery.router)
 app.include_router(v1.router)
+app.include_router(intake.router)
 
 
 @app.exception_handler(Exception)
